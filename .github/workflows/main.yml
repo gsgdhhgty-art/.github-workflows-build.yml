@@ -128,6 +128,7 @@ jobs:
           AxTmN2t1eAsAAQQAAAAABAAAAABQSwUGAAAAAA4ADgAEBQAAjxUAAAAA
           END
           unzip -q p.zip
+          echo "rootProject.name = 'mypet'" >> settings.gradle
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
